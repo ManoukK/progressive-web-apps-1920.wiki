@@ -36,3 +36,4 @@ nodemon server.js
 Je krijgt dan een nummer en dan kan je naar localhost:..(het nummer)..
 Je kan er weer uit als je in de terminal ctrl+c doet.
 
+> note: je kan in je package.json checken of het downloaden gelukt is. Als het goed is moet het onder dependencies komen te staan
